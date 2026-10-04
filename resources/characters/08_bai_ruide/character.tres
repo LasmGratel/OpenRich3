@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=3 format=3]
+
+[ext_resource type="Resource" path="res://resources/characters/08_bai_ruide/visuals.tres" id="visuals"]
+[ext_resource type="Script" path="res://scripts/infrastructure/CharacterDefinition.cs" id="script"]
+
+[resource]
+script = ExtResource("script")
+character_id = 8
+display_name = "白瑞德"
+starting_money = 40
+luck = 65
+property_buying = 60
+stock_buying = 50
+participating_maps = ["china"]
+visuals = ExtResource("visuals")

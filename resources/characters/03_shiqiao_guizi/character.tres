@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=3 format=3]
+
+[ext_resource type="Resource" path="res://resources/characters/03_shiqiao_guizi/visuals.tres" id="visuals"]
+[ext_resource type="Script" path="res://scripts/infrastructure/CharacterDefinition.cs" id="script"]
+
+[resource]
+script = ExtResource("script")
+character_id = 3
+display_name = "石橋貴子"
+starting_money = 55
+luck = 22
+property_buying = 50
+stock_buying = 70
+participating_maps = ["taiwan"]
+visuals = ExtResource("visuals")

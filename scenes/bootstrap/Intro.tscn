@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/presentation/Intro.cs" id="1_intro"]
+[ext_resource type="Script" uid="uid://po8dgf7qs7q6" path="res://scripts/presentation/IntroFrameDisplay.cs" id="2_display"]
+
+[node name="Intro" type="Node"]
+script = ExtResource("1_intro")
+
+[node name="IntroDisplay" type="Node2D" parent="."]
+script = ExtResource("2_display")

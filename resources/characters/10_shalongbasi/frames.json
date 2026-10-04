@@ -1,0 +1,433 @@
+{
+  "ppm": [
+    {
+      "emotion": "normal",
+      "source": "ppm-51.png",
+      "frame": 0
+    },
+    {
+      "emotion": "happy",
+      "source": "ppm-52.png",
+      "frame": 1
+    },
+    {
+      "emotion": "sad",
+      "source": "ppm-53.png",
+      "frame": 2
+    },
+    {
+      "emotion": "depressed",
+      "source": "ppm-54.png",
+      "frame": 3
+    },
+    {
+      "emotion": "goofy",
+      "source": "ppm-55.png",
+      "frame": 4
+    }
+  ],
+  "pps": {
+    "normal": [
+      {
+        "vehicle": "walk",
+        "direction": "up",
+        "source_index": 561,
+        "source": "pps-561.png",
+        "atlas_frame": 0
+      },
+      {
+        "vehicle": "walk",
+        "direction": "right",
+        "source_index": 562,
+        "source": "pps-562.png",
+        "atlas_frame": 1
+      },
+      {
+        "vehicle": "walk",
+        "direction": "down",
+        "source_index": 563,
+        "source": "pps-563.png",
+        "atlas_frame": 2
+      },
+      {
+        "vehicle": "walk",
+        "direction": "left",
+        "source_index": 564,
+        "source": "pps-564.png",
+        "atlas_frame": 3
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "up",
+        "source_index": 565,
+        "source": "pps-565.png",
+        "atlas_frame": 4
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "right",
+        "source_index": 566,
+        "source": "pps-566.png",
+        "atlas_frame": 5
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "down",
+        "source_index": 567,
+        "source": "pps-567.png",
+        "atlas_frame": 6
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "left",
+        "source_index": 568,
+        "source": "pps-568.png",
+        "atlas_frame": 7
+      },
+      {
+        "vehicle": "car",
+        "direction": "up",
+        "source_index": 569,
+        "source": "pps-569.png",
+        "atlas_frame": 8
+      },
+      {
+        "vehicle": "car",
+        "direction": "right",
+        "source_index": 570,
+        "source": "pps-570.png",
+        "atlas_frame": 9
+      },
+      {
+        "vehicle": "car",
+        "direction": "down",
+        "source_index": 571,
+        "source": "pps-571.png",
+        "atlas_frame": 10
+      },
+      {
+        "vehicle": "car",
+        "direction": "left",
+        "source_index": 572,
+        "source": "pps-572.png",
+        "atlas_frame": 11
+      }
+    ],
+    "happy": [
+      {
+        "vehicle": "walk",
+        "direction": "up",
+        "source_index": 573,
+        "source": "pps-573.png",
+        "atlas_frame": 0
+      },
+      {
+        "vehicle": "walk",
+        "direction": "right",
+        "source_index": 574,
+        "source": "pps-574.png",
+        "atlas_frame": 1
+      },
+      {
+        "vehicle": "walk",
+        "direction": "down",
+        "source_index": 575,
+        "source": "pps-575.png",
+        "atlas_frame": 2
+      },
+      {
+        "vehicle": "walk",
+        "direction": "left",
+        "source_index": 576,
+        "source": "pps-576.png",
+        "atlas_frame": 3
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "up",
+        "source_index": 577,
+        "source": "pps-577.png",
+        "atlas_frame": 4
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "right",
+        "source_index": 578,
+        "source": "pps-578.png",
+        "atlas_frame": 5
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "down",
+        "source_index": 579,
+        "source": "pps-579.png",
+        "atlas_frame": 6
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "left",
+        "source_index": 580,
+        "source": "pps-580.png",
+        "atlas_frame": 7
+      },
+      {
+        "vehicle": "car",
+        "direction": "up",
+        "source_index": 581,
+        "source": "pps-581.png",
+        "atlas_frame": 8
+      },
+      {
+        "vehicle": "car",
+        "direction": "right",
+        "source_index": 582,
+        "source": "pps-582.png",
+        "atlas_frame": 9
+      },
+      {
+        "vehicle": "car",
+        "direction": "down",
+        "source_index": 583,
+        "source": "pps-583.png",
+        "atlas_frame": 10
+      },
+      {
+        "vehicle": "car",
+        "direction": "left",
+        "source_index": 584,
+        "source": "pps-584.png",
+        "atlas_frame": 11
+      }
+    ],
+    "sad": [
+      {
+        "vehicle": "walk",
+        "direction": "up",
+        "source_index": 585,
+        "source": "pps-585.png",
+        "atlas_frame": 0
+      },
+      {
+        "vehicle": "walk",
+        "direction": "right",
+        "source_index": 586,
+        "source": "pps-586.png",
+        "atlas_frame": 1
+      },
+      {
+        "vehicle": "walk",
+        "direction": "down",
+        "source_index": 587,
+        "source": "pps-587.png",
+        "atlas_frame": 2
+      },
+      {
+        "vehicle": "walk",
+        "direction": "left",
+        "source_index": 588,
+        "source": "pps-588.png",
+        "atlas_frame": 3
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "up",
+        "source_index": 589,
+        "source": "pps-589.png",
+        "atlas_frame": 4
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "right",
+        "source_index": 590,
+        "source": "pps-590.png",
+        "atlas_frame": 5
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "down",
+        "source_index": 591,
+        "source": "pps-591.png",
+        "atlas_frame": 6
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "left",
+        "source_index": 592,
+        "source": "pps-592.png",
+        "atlas_frame": 7
+      },
+      {
+        "vehicle": "car",
+        "direction": "up",
+        "source_index": 593,
+        "source": "pps-593.png",
+        "atlas_frame": 8
+      },
+      {
+        "vehicle": "car",
+        "direction": "right",
+        "source_index": 594,
+        "source": "pps-594.png",
+        "atlas_frame": 9
+      },
+      {
+        "vehicle": "car",
+        "direction": "down",
+        "source_index": 595,
+        "source": "pps-595.png",
+        "atlas_frame": 10
+      },
+      {
+        "vehicle": "car",
+        "direction": "left",
+        "source_index": 596,
+        "source": "pps-596.png",
+        "atlas_frame": 11
+      }
+    ],
+    "depressed": [
+      {
+        "vehicle": "walk",
+        "direction": "up",
+        "source_index": 597,
+        "source": "pps-597.png",
+        "atlas_frame": 0
+      },
+      {
+        "vehicle": "walk",
+        "direction": "right",
+        "source_index": 598,
+        "source": "pps-598.png",
+        "atlas_frame": 1
+      },
+      {
+        "vehicle": "walk",
+        "direction": "down",
+        "source_index": 599,
+        "source": "pps-599.png",
+        "atlas_frame": 2
+      },
+      {
+        "vehicle": "walk",
+        "direction": "left",
+        "source_index": 600,
+        "source": "pps-600.png",
+        "atlas_frame": 3
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "up",
+        "source_index": 601,
+        "source": "pps-601.png",
+        "atlas_frame": 4
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "right",
+        "source_index": 602,
+        "source": "pps-602.png",
+        "atlas_frame": 5
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "down",
+        "source_index": 603,
+        "source": "pps-603.png",
+        "atlas_frame": 6
+      },
+      {
+        "vehicle": "motorcycle",
+        "direction": "left",
+        "source_index": 604,
+        "source": "pps-604.png",
+        "atlas_frame": 7
+      },
+      {
+        "vehicle": "car",
+        "direction": "up",
+        "source_index": 605,
+        "source": "pps-605.png",
+        "atlas_frame": 8
+      },
+      {
+        "vehicle": "car",
+        "direction": "right",
+        "source_index": 606,
+        "source": "pps-606.png",
+        "atlas_frame": 9
+      },
+      {
+        "vehicle": "car",
+        "direction": "down",
+        "source_index": 607,
+        "source": "pps-607.png",
+        "atlas_frame": 10
+      },
+      {
+        "vehicle": "car",
+        "direction": "left",
+        "source_index": 608,
+        "source": "pps-608.png",
+        "atlas_frame": 11
+      }
+    ]
+  },
+  "boats": [
+    {
+      "side": "right",
+      "mood": "normal",
+      "source_index": 609,
+      "source": "pps-609.png",
+      "atlas_frame": 0
+    },
+    {
+      "side": "right",
+      "mood": "happy",
+      "source_index": 610,
+      "source": "pps-610.png",
+      "atlas_frame": 1
+    },
+    {
+      "side": "right",
+      "mood": "sad",
+      "source_index": 611,
+      "source": "pps-611.png",
+      "atlas_frame": 2
+    },
+    {
+      "side": "right",
+      "mood": "sleepwalking",
+      "source_index": 612,
+      "source": "pps-612.png",
+      "atlas_frame": 3
+    },
+    {
+      "side": "left",
+      "mood": "normal",
+      "source_index": 613,
+      "source": "pps-613.png",
+      "atlas_frame": 4
+    },
+    {
+      "side": "left",
+      "mood": "happy",
+      "source_index": 614,
+      "source": "pps-614.png",
+      "atlas_frame": 5
+    },
+    {
+      "side": "left",
+      "mood": "sad",
+      "source_index": 615,
+      "source": "pps-615.png",
+      "atlas_frame": 6
+    },
+    {
+      "side": "left",
+      "mood": "sleepwalking",
+      "source_index": 616,
+      "source": "pps-616.png",
+      "atlas_frame": 7
+    }
+  ]
+}

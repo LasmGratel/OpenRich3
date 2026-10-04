@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=3 format=3]
+
+[ext_resource type="Resource" path="res://resources/characters/07_andre/visuals.tres" id="visuals"]
+[ext_resource type="Script" path="res://scripts/infrastructure/CharacterDefinition.cs" id="script"]
+
+[resource]
+script = ExtResource("script")
+character_id = 7
+display_name = "安德烈"
+starting_money = 65
+luck = 35
+property_buying = 35
+stock_buying = 55
+participating_maps = ["china"]
+visuals = ExtResource("visuals")

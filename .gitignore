@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+# Locally extracted original game assets; keep them out of commits.
+/resources/extracted/
+/resources/boards/generated/
+/resources/pvs-input/
+/resources/pvs-input-all/
+/resource/font/*.png
+/resource/font/*.png.import
+/resource/font/*.fnt
+/resource/font/*.fnt.import
+/resource/font/manifest.json
+/tests/domain/bin/
+/tests/domain/obj/

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=3 format=3]
+
+[ext_resource type="Resource" path="res://resources/characters/00_sun_xiaomei/visuals.tres" id="visuals"]
+[ext_resource type="Script" path="res://scripts/infrastructure/CharacterDefinition.cs" id="script"]
+
+[resource]
+script = ExtResource("script")
+character_id = 0
+display_name = "孫小美"
+starting_money = 30
+luck = 15
+property_buying = 85
+stock_buying = 25
+participating_maps = ["taipei", "china"]
+visuals = ExtResource("visuals")

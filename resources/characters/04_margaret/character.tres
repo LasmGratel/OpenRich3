@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=3 format=3]
+
+[ext_resource type="Resource" path="res://resources/characters/04_margaret/visuals.tres" id="visuals"]
+[ext_resource type="Script" path="res://scripts/infrastructure/CharacterDefinition.cs" id="script"]
+
+[resource]
+script = ExtResource("script")
+character_id = 4
+display_name = "瑪格麗特"
+starting_money = 60
+luck = 70
+property_buying = 10
+stock_buying = 40
+participating_maps = ["taiwan"]
+visuals = ExtResource("visuals")

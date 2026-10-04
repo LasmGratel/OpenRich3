@@ -1,0 +1,76 @@
+address	length	value
+1000:a1e0	54	  run-time error R6005  - not enough memory on exec  $
+1000:a219	47	  run-time error R6006  - bad format on exec  $
+1000:a24b	52	  run-time error R6007  - bad environment on exec  $
+1000:bc95	14	Device timeout
+1000:bca6	12	Device fault
+1000:bcb5	12	Out of paper
+1000:bcc4	17	Variable required
+1000:bcd8	14	FIELD overflow
+1000:bce9	23	Bad file name or number
+1000:bd03	14	File not found
+1000:bd14	13	Bad file mode
+1000:bd24	17	File already open
+1000:bd38	22	FIELD statement active
+1000:bd51	16	Device I/O error
+1000:bd64	19	File already exists
+1000:bd7a	17	Bad record length
+1000:bd8e	9	Disk full
+1000:bd9a	22	Input past end of file
+1000:bdb3	17	Bad record number
+1000:bdc7	13	Bad file name
+1000:bdd7	14	Too many files
+1000:bde8	29	Communication-buffer overflow
+1000:be08	14	Disk not ready
+1000:be19	16	Disk-media error
+1000:be2c	19	Rename across disks
+1000:be42	22	Path/File access error
+1000:be5b	14	Path not found
+1000:be6c	12	Syntax error
+1000:be7b	20	RETURN without GOSUB
+1000:be92	11	Out of DATA
+1000:bea0	21	Illegal function call
+1000:beb8	8	Overflow
+1000:bec3	13	Out of memory
+1000:bed3	22	Subscript out of range
+1000:beec	20	Duplicate definition
+1000:bf03	16	Division by zero
+1000:bf16	13	Type mismatch
+1000:bf26	19	Out of string space
+1000:bf3c	26	String formula too complex
+1000:bf59	9	No RESUME
+1000:bf65	20	RESUME without error
+1000:bf7c	14	Internal error
+1000:bf8d	18	Device unavailable
+1000:bfa2	17	Permission denied
+1000:bfb6	19	Feature unavailable
+1000:bfcc	15	Feature removed
+1000:bfde	17	Unprintable error
+1000:bff2	15	Redo from start
+1000:c004	10	Bytes free
+1000:c011	36	Random-number seed (-32768 to 32767)
+1000:c038	31	Hit any key to return to system
+1000:c068	5	line 
+1000:c070	7	module 
+1000:c07a	12	 at address 
+1000:c093	20	String space corrupt
+1000:c0b1	18	Out of stack space
+1000:c0c6	18	No line number in 
+1000:c0db	36	Error during run-time initialization
+1000:c102	13	Out of memory
+1000:c112	22	DOS memory-arena error
+1000:c12b	16	Far heap corrupt
+1000:c13e	25	R6000  - stack overflow  
+1000:c15a	36	R6002  - floating point not loaded  
+1000:c181	30	R6003  - integer divide by 0  
+1000:c1a2	35	R6004  - DOS 2.10 or later required
+1000:c1c8	41	R6008  - not enough space for arguments  
+1000:c1f4	43	R6009  - not enough space for environment  
+1000:c222	35	R6012  - illegal near pointer use  
+1000:c248	34	R6013  - illegal far pointer use  
+1000:c26d	36	R6014  - control-BREAK encountered  
+1000:c294	31	R6015  - unexpected interrupt  
+1000:c2b6	17	  run-time error 
+1000:c2ea	9	SETUP.DAT
+1000:c340	10	MUSIC.MKFo
+1000:c4fe	20	COMSPEC=\COMMAND.COM

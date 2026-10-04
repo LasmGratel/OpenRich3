@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=3 format=3]
+
+[ext_resource type="Resource" path="res://resources/characters/06_jin_kaizi/visuals.tres" id="visuals"]
+[ext_resource type="Script" path="res://scripts/infrastructure/CharacterDefinition.cs" id="script"]
+
+[resource]
+script = ExtResource("script")
+character_id = 6
+display_name = "金凱子"
+starting_money = 95
+luck = 55
+property_buying = 55
+stock_buying = 45
+participating_maps = ["taiwan"]
+visuals = ExtResource("visuals")

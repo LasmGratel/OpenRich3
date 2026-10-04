@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=3 format=3]
+
+[ext_resource type="Resource" path="res://resources/characters/11_atu/visuals.tres" id="visuals"]
+[ext_resource type="Script" path="res://scripts/infrastructure/CharacterDefinition.cs" id="script"]
+
+[resource]
+script = ExtResource("script")
+character_id = 11
+display_name = "阿土"
+starting_money = 45
+luck = 45
+property_buying = 75
+stock_buying = 35
+participating_maps = ["taiwan"]
+visuals = ExtResource("visuals")

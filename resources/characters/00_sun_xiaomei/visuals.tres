@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="CharacterVisuals" format=3 uid="uid://3j254chtjthb"]
+
+[ext_resource type="Script" uid="uid://clm8hafv4l5dx" path="res://scripts/infrastructure/CharacterVisuals.cs" id="script"]
+
+[resource]
+script = ExtResource("script")

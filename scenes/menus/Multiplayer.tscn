@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://2qcr5j5vmp20"]
+
+[ext_resource type="Script" uid="uid://t34c6irq4ha3" path="res://scripts/presentation/Multiplayer.cs" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dy0w6ms3c81nb" path="res://resources/extracted/ui/screen-44.png" id="2_screen"]
+[ext_resource type="Texture2D" uid="uid://btadya2sang80" path="res://resources/extracted/ui/wintab-19-1.png" id="3_r6dc6"]
+[ext_resource type="Texture2D" uid="uid://bnhvx8opj1fom" path="res://resources/extracted/ui/wintab-19-2.png" id="4_itrq8"]
+[ext_resource type="Texture2D" uid="uid://3wtm1mk75ib3" path="res://resources/extracted/ui/wintab-19-3.png" id="5_cx2dk"]
+[ext_resource type="Texture2D" uid="uid://ce1l3og1t7bl3" path="res://resources/extracted/ui/wintab-19-4.png" id="6_fgpk2"]
+
+[node name="Multiplayer" type="Node" unique_id=1183549430]
+script = ExtResource("1_script")
+
+[node name="Interface" type="Control" parent="." unique_id=1998376438]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 400.0
+mouse_filter = 2
+
+[node name="Screen" type="TextureRect" parent="Interface" unique_id=665210222]
+texture_filter = 1
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 400.0
+mouse_filter = 2
+texture = ExtResource("2_screen")
+expand_mode = 1
+
+[node name="BackButton" type="Button" parent="Interface" unique_id=1813601247]
+layout_mode = 0
+offset_left = 224.0
+offset_top = 320.0
+offset_right = 377.0
+offset_bottom = 347.0
+flat = true
+
+[node name="Wintab191" type="TextureRect" parent="." unique_id=1166862904]
+offset_left = 108.0
+offset_top = 172.0
+offset_right = 526.0
+offset_bottom = 294.0
+texture = ExtResource("3_r6dc6")
+stretch_mode = 3
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=245255942]
+offset_left = 141.0
+offset_top = 178.0
+offset_right = 237.0
+offset_bottom = 276.0
+texture_pressed = ExtResource("4_itrq8")
+texture_hover = ExtResource("4_itrq8")
+texture_focused = ExtResource("4_itrq8")
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=853848053]
+offset_left = 261.0
+offset_top = 178.0
+offset_right = 325.0
+offset_bottom = 288.0
+texture_pressed = ExtResource("5_cx2dk")
+texture_hover = ExtResource("5_cx2dk")
+texture_focused = ExtResource("5_cx2dk")
+
+[node name="TextureButton3" type="TextureButton" parent="." unique_id=1832378244]
+offset_left = 333.0
+offset_top = 178.0
+offset_right = 493.0
+offset_bottom = 288.0
+texture_pressed = ExtResource("6_fgpk2")
+texture_hover = ExtResource("6_fgpk2")
+texture_focused = ExtResource("6_fgpk2")

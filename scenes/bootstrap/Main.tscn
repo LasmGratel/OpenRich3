@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://ct0am76chshpe"]
+
+[ext_resource type="Script" uid="uid://bbrwulflbubbg" path="res://scripts/presentation/Main.cs" id="1_main"]
+[ext_resource type="Texture2D" uid="uid://b3w7w2vkmkwuo" path="res://resources/extracted/ui/screen-1.png" id="3_artwork"]
+[ext_resource type="Texture2D" uid="uid://3tlmycw7ybr6" path="res://resources/extracted/ui/wintab-20-1.png" id="4_buttons"]
+[ext_resource type="Texture2D" uid="uid://c0uw0latw82ql" path="res://resources/extracted/ui/wintab-20-2.png" id="5_single"]
+[ext_resource type="Texture2D" uid="uid://05pcvhromdtd" path="res://resources/extracted/ui/wintab-20-3.png" id="6_multi"]
+[ext_resource type="Texture2D" uid="uid://b3mwcg651ao0u" path="res://resources/extracted/ui/wintab-20-4.png" id="7_load"]
+[ext_resource type="Texture2D" uid="uid://dinq7gvrs487m" path="res://resources/extracted/ui/wintab-20-5.png" id="8_exit"]
+
+[node name="Main" type="Node" unique_id=60218195]
+script = ExtResource("1_main")
+
+[node name="TitleMenu" type="Control" parent="." unique_id=119777906]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 400.0
+mouse_filter = 2
+
+[node name="OriginalMenuArtwork" type="TextureRect" parent="TitleMenu" unique_id=1386772725]
+texture_filter = 1
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 400.0
+mouse_filter = 2
+texture = ExtResource("3_artwork")
+expand_mode = 1
+
+[node name="DefaultButtons" type="TextureRect" parent="TitleMenu" unique_id=1302445279]
+texture_filter = 1
+layout_mode = 0
+offset_left = 88.0
+offset_top = 242.0
+offset_right = 552.0
+offset_bottom = 333.0
+mouse_filter = 2
+texture = ExtResource("4_buttons")
+expand_mode = 1
+
+[node name="MenuButtons" type="Control" parent="TitleMenu" unique_id=1958085332]
+layout_mode = 1
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 400.0
+mouse_filter = 1
+
+[node name="SinglePlayer" type="TextureButton" parent="TitleMenu/MenuButtons" unique_id=496027788]
+texture_filter = 1
+layout_mode = 0
+offset_left = 88.0
+offset_top = 242.0
+offset_right = 192.0
+offset_bottom = 332.0
+texture_pressed = ExtResource("5_single")
+texture_hover = ExtResource("5_single")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Multiplayer" type="TextureButton" parent="TitleMenu/MenuButtons" unique_id=2106918197]
+texture_filter = 1
+layout_mode = 0
+offset_left = 208.0
+offset_top = 242.0
+offset_right = 312.0
+offset_bottom = 332.0
+texture_pressed = ExtResource("6_multi")
+texture_hover = ExtResource("6_multi")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="LoadProgress" type="TextureButton" parent="TitleMenu/MenuButtons" unique_id=821008347]
+texture_filter = 1
+layout_mode = 0
+offset_left = 328.0
+offset_top = 242.0
+offset_right = 432.0
+offset_bottom = 333.0
+texture_pressed = ExtResource("7_load")
+texture_hover = ExtResource("7_load")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ExitDos" type="TextureButton" parent="TitleMenu/MenuButtons" unique_id=1085238736]
+texture_filter = 1
+layout_mode = 0
+offset_left = 448.0
+offset_top = 242.0
+offset_right = 552.0
+offset_bottom = 333.0
+texture_pressed = ExtResource("8_exit")
+texture_hover = ExtResource("8_exit")
+ignore_texture_size = true
+stretch_mode = 0

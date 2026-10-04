@@ -1,0 +1,34 @@
+address	length	value
+1000:0005	5	H3   
+2000:2360	10	blGAME    
+2000:52b0	10	blMOUSESUB
+2000:5c50	10	blRICHSUB 
+3000:4ba0	10	blWORSUB  
+4000:47e0	15	Redo from start
+4000:47f2	10	Bytes free
+4000:47ff	36	Random-number seed (-32768 to 32767)
+4000:4826	31	Hit any key to return to system
+4000:4856	5	line 
+4000:485e	7	module 
+4000:4868	12	 at address 
+4000:4881	17	Error 00 occurred
+4000:4895	17	Unprintable error
+4000:48a9	14	Internal error
+4000:4936	9	Setup.DAT
+4000:4948	11	SHOPGBK.DAT
+4000:499a	8	DATE.BLK
+4000:4bc6	9	MOUSE.MKF
+4000:4c4b	17	Check CD-ROM ....
+4000:4cbf	12	EVENTVOC.MKF
+4000:4dc1	8	BASE.GOP
+4000:4e28	9	WOR16.FON
+4000:4e4c	9	WOR16.ASC
+4000:4e6e	9	NUM16.FON
+4000:4e92	9	NUM32.FON
+4000:4eee	8	Card.BLK
+4000:4f90	23	 0, 7, 4,12, 6, 1, 0, 0
+4000:4faa	37	  25,100, 25, 30, 30, 15, 150 ,80, 20
+4000:4fd2	29	 0, 0, 0, 0, 0, 1, 0, 1, 5,-1
+4000:4ff2	29	 5,-1, 0,-1, 0,-1, 0,-1, 0,-1
+4000:507f	48	  9,23, 10,23, 11,22, 12,21,  1,20,  2,19,  3,20
+4000:50b2	21	 0,-1, 1,0, 0,1, -1,0

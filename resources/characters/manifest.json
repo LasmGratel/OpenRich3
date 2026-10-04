@@ -1,0 +1,457 @@
+{
+  "format": 1,
+  "source": "resources/extracted/characters",
+  "notes": [
+    "PPS source numbers are 1-based indices from PPS.MKF extraction.",
+    "Each character has 56 PPS frames: four ground states x walk/motorcycle/car x four directions, then eight boat frames.",
+    "The goofy emotion exists in PPM only; the original PPS set has no separate goofy group."
+  ],
+  "characters": [
+    {
+      "id": 0,
+      "source_character_number": 1,
+      "slug": "sun_xiaomei",
+      "name": "孫小美",
+      "stats": {
+        "money": 30,
+        "luck": 15,
+        "property_buying": 85,
+        "stock_buying": 25
+      },
+      "maps": [
+        "taipei",
+        "china"
+      ],
+      "directory": "00_sun_xiaomei",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        1,
+        5
+      ],
+      "pps_source_range": [
+        1,
+        56
+      ]
+    },
+    {
+      "id": 1,
+      "source_character_number": 2,
+      "slug": "qian_furen",
+      "name": "錢夫人",
+      "stats": {
+        "money": 50,
+        "luck": 60,
+        "property_buying": 42,
+        "stock_buying": 65
+      },
+      "maps": [
+        "taipei",
+        "taiwan"
+      ],
+      "directory": "01_qian_furen",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        6,
+        10
+      ],
+      "pps_source_range": [
+        57,
+        112
+      ]
+    },
+    {
+      "id": 2,
+      "source_character_number": 3,
+      "slug": "jennifer",
+      "name": "珍妮佛",
+      "stats": {
+        "money": 15,
+        "luck": 40,
+        "property_buying": 30,
+        "stock_buying": 90
+      },
+      "maps": [
+        "china"
+      ],
+      "directory": "02_jennifer",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        11,
+        15
+      ],
+      "pps_source_range": [
+        113,
+        168
+      ]
+    },
+    {
+      "id": 3,
+      "source_character_number": 4,
+      "slug": "shiqiao_guizi",
+      "name": "石橋貴子",
+      "stats": {
+        "money": 55,
+        "luck": 22,
+        "property_buying": 50,
+        "stock_buying": 70
+      },
+      "maps": [
+        "taiwan"
+      ],
+      "directory": "03_shiqiao_guizi",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        16,
+        20
+      ],
+      "pps_source_range": [
+        169,
+        224
+      ]
+    },
+    {
+      "id": 4,
+      "source_character_number": 5,
+      "slug": "margaret",
+      "name": "瑪格麗特",
+      "stats": {
+        "money": 60,
+        "luck": 70,
+        "property_buying": 10,
+        "stock_buying": 40
+      },
+      "maps": [
+        "taiwan"
+      ],
+      "directory": "04_margaret",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        21,
+        25
+      ],
+      "pps_source_range": [
+        225,
+        280
+      ]
+    },
+    {
+      "id": 5,
+      "source_character_number": 6,
+      "slug": "lin_jiaojiao",
+      "name": "林嬌嬌",
+      "stats": {
+        "money": 70,
+        "luck": 50,
+        "property_buying": 66,
+        "stock_buying": 30
+      },
+      "maps": [
+        "china"
+      ],
+      "directory": "05_lin_jiaojiao",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        26,
+        30
+      ],
+      "pps_source_range": [
+        281,
+        336
+      ]
+    },
+    {
+      "id": 6,
+      "source_character_number": 7,
+      "slug": "jin_kaizi",
+      "name": "金凱子",
+      "stats": {
+        "money": 95,
+        "luck": 55,
+        "property_buying": 55,
+        "stock_buying": 45
+      },
+      "maps": [
+        "taiwan"
+      ],
+      "directory": "06_jin_kaizi",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        31,
+        35
+      ],
+      "pps_source_range": [
+        337,
+        392
+      ]
+    },
+    {
+      "id": 7,
+      "source_character_number": 8,
+      "slug": "andre",
+      "name": "安德烈",
+      "stats": {
+        "money": 65,
+        "luck": 35,
+        "property_buying": 35,
+        "stock_buying": 55
+      },
+      "maps": [
+        "china"
+      ],
+      "directory": "07_andre",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        36,
+        40
+      ],
+      "pps_source_range": [
+        393,
+        448
+      ]
+    },
+    {
+      "id": 8,
+      "source_character_number": 9,
+      "slug": "bai_ruide",
+      "name": "白瑞德",
+      "stats": {
+        "money": 40,
+        "luck": 65,
+        "property_buying": 60,
+        "stock_buying": 50
+      },
+      "maps": [
+        "china"
+      ],
+      "directory": "08_bai_ruide",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        41,
+        45
+      ],
+      "pps_source_range": [
+        449,
+        504
+      ]
+    },
+    {
+      "id": 9,
+      "source_character_number": 10,
+      "slug": "danny",
+      "name": "小丹尼",
+      "stats": {
+        "money": 25,
+        "luck": 95,
+        "property_buying": 25,
+        "stock_buying": 10
+      },
+      "maps": [
+        "taipei"
+      ],
+      "directory": "09_danny",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        46,
+        50
+      ],
+      "pps_source_range": [
+        505,
+        560
+      ]
+    },
+    {
+      "id": 10,
+      "source_character_number": 11,
+      "slug": "shalongbasi",
+      "name": "沙隆巴斯",
+      "stats": {
+        "money": 35,
+        "luck": 30,
+        "property_buying": 45,
+        "stock_buying": 60
+      },
+      "maps": [
+        "taipei"
+      ],
+      "directory": "10_shalongbasi",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        51,
+        55
+      ],
+      "pps_source_range": [
+        561,
+        616
+      ]
+    },
+    {
+      "id": 11,
+      "source_character_number": 12,
+      "slug": "atu",
+      "name": "阿土",
+      "stats": {
+        "money": 45,
+        "luck": 45,
+        "property_buying": 75,
+        "stock_buying": 35
+      },
+      "maps": [
+        "taiwan"
+      ],
+      "directory": "11_atu",
+      "files": [
+        "face.png",
+        "ppm.png",
+        "pps_normal.png",
+        "pps_happy.png",
+        "pps_sad.png",
+        "pps_depressed.png",
+        "pps_boats.png",
+        "frames.json",
+        "sprite_frames.tres",
+        "visuals.tres",
+        "character.tres"
+      ],
+      "ppm_source_range": [
+        56,
+        60
+      ],
+      "pps_source_range": [
+        617,
+        672
+      ]
+    }
+  ]
+}

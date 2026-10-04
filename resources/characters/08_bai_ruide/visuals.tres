@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CharacterVisuals" load_steps=10 format=3]
+
+[ext_resource type="Texture2D" path="res://resources/characters/08_bai_ruide/face.png" id="face"]
+[ext_resource type="Texture2D" path="res://resources/characters/08_bai_ruide/ppm.png" id="ppm"]
+[ext_resource type="Texture2D" path="res://resources/characters/08_bai_ruide/pps_normal.png" id="pps_normal"]
+[ext_resource type="Texture2D" path="res://resources/characters/08_bai_ruide/pps_happy.png" id="pps_happy"]
+[ext_resource type="Texture2D" path="res://resources/characters/08_bai_ruide/pps_sad.png" id="pps_sad"]
+[ext_resource type="Texture2D" path="res://resources/characters/08_bai_ruide/pps_depressed.png" id="pps_depressed"]
+[ext_resource type="Texture2D" path="res://resources/characters/08_bai_ruide/pps_boats.png" id="pps_boats"]
+[ext_resource type="SpriteFrames" path="res://resources/characters/08_bai_ruide/sprite_frames.tres" id="animation_frames"]
+[ext_resource type="Script" path="res://scripts/infrastructure/CharacterVisuals.cs" id="script"]
+
+[resource]
+script = ExtResource("script")
+face_texture = ExtResource("face")
+ppm_atlas = ExtResource("ppm")
+pps_normal_atlas = ExtResource("pps_normal")
+pps_happy_atlas = ExtResource("pps_happy")
+pps_sad_atlas = ExtResource("pps_sad")
+pps_depressed_atlas = ExtResource("pps_depressed")
+pps_boats_atlas = ExtResource("pps_boats")
+animation_frames = ExtResource("animation_frames")
+ppm_frame_size = Vector2i(80, 79)
+pps_frame_size = Vector2i(64, 64)

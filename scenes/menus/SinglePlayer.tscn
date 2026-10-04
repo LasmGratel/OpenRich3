@@ -1,0 +1,752 @@
+[gd_scene format=3 uid="uid://e0iciqj0y6ny"]
+
+[ext_resource type="Script" uid="uid://bli5vb86wkccx" path="res://scripts/presentation/SinglePlayer.cs" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://b7x8anae0ryq8" path="res://resources/extracted/ui/screen-45.png" id="2_screen"]
+[ext_resource type="FontFile" uid="uid://c055i5dt53pe5" path="res://resource/font/wor24.fnt" id="3_04eic"]
+[ext_resource type="FontFile" uid="uid://c7mo01nx756s3" path="res://resource/font/ModernDOS9x16.ttf" id="4_fuq8n"]
+
+[node name="SinglePlayer" type="Node" unique_id=1053755996]
+script = ExtResource("1_script")
+
+[node name="Interface" type="Control" parent="." unique_id=642549720]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 400.0
+mouse_filter = 2
+
+[node name="Screen" type="TextureRect" parent="Interface" unique_id=1469859570]
+texture_filter = 1
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 400.0
+mouse_filter = 2
+texture = ExtResource("2_screen")
+expand_mode = 1
+
+[node name="BackButton" type="Button" parent="Interface" unique_id=25331043]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 341.0
+offset_right = 253.0
+offset_bottom = 365.0
+flat = true
+
+[node name="ConfirmButton" type="Button" parent="Interface" unique_id=1759426736]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 341.0
+offset_right = 528.0
+offset_bottom = 365.0
+flat = true
+
+[node name="GridContainer" type="GridContainer" parent="Interface" unique_id=225161282]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 51.0
+offset_right = 599.0
+offset_bottom = 329.0
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 10
+columns = 6
+
+[node name="Control" type="Control" parent="Interface/GridContainer" unique_id=1895664465]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control" unique_id=639093511]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control" unique_id=1929259195]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control" unique_id=230664497]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control/GridContainer" unique_id=1943062524]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0.984314, 0.984314, 0.984314, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "孫小美"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control/GridContainer" unique_id=377440287]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control/GridContainer" unique_id=217745212]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control2" type="Control" parent="Interface/GridContainer" unique_id=835516584]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control2" unique_id=1178387474]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control2"]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control2" unique_id=800240404]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control2/GridContainer" unique_id=1245326684]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 190, 223, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "錢夫人"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control2/GridContainer" unique_id=1506322262]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control2/GridContainer" unique_id=1680994754]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control3" type="Control" parent="Interface/GridContainer" unique_id=483830128]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control3" unique_id=1961096136]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control3"]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control3" unique_id=984743986]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control3/GridContainer" unique_id=1059789180]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 190, 223, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "珍妮佛"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control3/GridContainer" unique_id=1858353772]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control3/GridContainer" unique_id=984806732]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control4" type="Control" parent="Interface/GridContainer" unique_id=315582799]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control4" unique_id=155699259]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control4"]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control4" unique_id=165713827]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control4/GridContainer" unique_id=1107528]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 190, 223, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "石橋貴子"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control4/GridContainer" unique_id=775438351]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control4/GridContainer" unique_id=1517579648]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control5" type="Control" parent="Interface/GridContainer" unique_id=292796423]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control5" unique_id=1252920444]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control5"]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control5" unique_id=1836547900]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control5/GridContainer" unique_id=2026872248]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 190, 223, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "瑪格麗特"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control5/GridContainer" unique_id=800753771]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control5/GridContainer" unique_id=640303043]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control6" type="Control" parent="Interface/GridContainer" unique_id=1283772696]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control6" unique_id=117047279]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control6"]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control6" unique_id=217587448]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control6/GridContainer" unique_id=559764932]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 190, 223, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "林嬌嬌"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control6/GridContainer" unique_id=376585064]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control6/GridContainer" unique_id=835673359]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control7" type="Control" parent="Interface/GridContainer" unique_id=1092190326]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control7" unique_id=1353442148]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control7"]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control7" unique_id=855558396]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control7/GridContainer" unique_id=1135164441]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 190, 223, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "金凱子"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control7/GridContainer" unique_id=1463909216]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control7/GridContainer" unique_id=1152144160]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control8" type="Control" parent="Interface/GridContainer" unique_id=1514722492]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control8" unique_id=1680351131]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control8"]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control8" unique_id=478086592]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control8/GridContainer" unique_id=189708620]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 190, 223, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "安德烈"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control8/GridContainer" unique_id=1295618188]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control8/GridContainer" unique_id=159254270]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control9" type="Control" parent="Interface/GridContainer" unique_id=1152920421]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control9" unique_id=1508607857]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control9"]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control9" unique_id=1222382629]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control9/GridContainer" unique_id=605282962]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 190, 223, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "白瑞德"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control9/GridContainer" unique_id=37382427]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control9/GridContainer" unique_id=1419611471]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control10" type="Control" parent="Interface/GridContainer" unique_id=183529043]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control10" unique_id=340664138]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control10"]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control10" unique_id=413163827]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control10/GridContainer" unique_id=890910412]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 190, 223, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "小丹尼"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control10/GridContainer" unique_id=913213368]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control10/GridContainer" unique_id=1372749165]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control11" type="Control" parent="Interface/GridContainer" unique_id=624514643]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control11" unique_id=2104581753]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control11"]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control11" unique_id=1980503487]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control11/GridContainer" unique_id=1993885957]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 190, 223, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "沙隆巴斯"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control11/GridContainer" unique_id=199053783]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control11/GridContainer" unique_id=1721801953]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control12" type="Control" parent="Interface/GridContainer" unique_id=1835288123]
+custom_minimum_size = Vector2(88, 134)
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Interface/GridContainer/Control12" unique_id=1392890515]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 134.0
+toggle_mode = true
+
+[node name="ColorRect" type="ColorRect" parent="Interface/GridContainer/Control12"]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 87.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0, 0.745098, 0.87451, 1)
+
+[node name="GridContainer" type="Control" parent="Interface/GridContainer/Control12" unique_id=1357362361]
+anchors_preset = 0
+offset_right = 88.0
+offset_bottom = 135.0
+
+[node name="Label" type="Label" parent="Interface/GridContainer/Control12/GridContainer" unique_id=161889726]
+custom_minimum_size = Vector2(88, 26)
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0, 190, 223, 1)
+theme_override_fonts/font = ExtResource("3_04eic")
+text = "阿土"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Interface/GridContainer/Control12/GridContainer" unique_id=328777554]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 41.0
+offset_right = 73.0
+offset_bottom = 105.0
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Label2" type="Label" parent="Interface/GridContainer/Control12/GridContainer" unique_id=999480465]
+visible = false
+custom_minimum_size = Vector2(88, 23)
+layout_mode = 0
+offset_top = 112.0
+offset_right = 88.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(255, 247, 0, 1)
+theme_override_fonts/font = ExtResource("4_fuq8n")
+text = "1P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="Interface" unique_id=2122619203]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=3 format=3]
+
+[ext_resource type="Resource" path="res://resources/characters/01_qian_furen/visuals.tres" id="visuals"]
+[ext_resource type="Script" path="res://scripts/infrastructure/CharacterDefinition.cs" id="script"]
+
+[resource]
+script = ExtResource("script")
+character_id = 1
+display_name = "錢夫人"
+starting_money = 50
+luck = 60
+property_buying = 42
+stock_buying = 65
+participating_maps = ["taipei", "taiwan"]
+visuals = ExtResource("visuals")
