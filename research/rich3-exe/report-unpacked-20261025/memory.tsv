@@ -1,0 +1,5 @@
+name	start	end	length	read	write	execute	initialized	volatile
+CODE_0	1000:0000	3000:914f	168272	true	true	true	true	false
+CODE_1	3915:0000	3915:e14f	57680	true	true	true	true	false
+DATA	3915:e150	4000:923f	8096	true	true	false	false	false
+HEADER	HEADER::00000000	HEADER::000001ff	512	false	false	false	true	false

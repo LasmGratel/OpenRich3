@@ -44,13 +44,13 @@ public class ExportRich3Report extends GhidraScript {
         writeDisassembly(root.resolve("disassembly.asm"));
         writeCalls(root.resolve("call_refs.tsv"));
         writeDecompilation(root.resolve("decompilation.c"));
-        println("Exported RICH3 report to " + root);
+        println("Exported " + currentProgram.getName() + " report to " + root);
     }
 
     private void writeSummary(Path path) throws IOException {
         try (PrintWriter out = writer(path)) {
             Program program = currentProgram;
-            out.println("# RICH3.exe Ghidra analysis");
+            out.println("# " + escape(program.getName()) + " Ghidra analysis");
             out.println();
             out.println("- Executable: `" + escape(program.getExecutablePath()) + "`");
             out.println("- Format: " + escape(program.getExecutableFormat()));

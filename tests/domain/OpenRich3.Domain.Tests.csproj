@@ -13,5 +13,6 @@
     </PackageReference>
     <Compile Include="../../scripts/domain/*.cs" Link="Domain/%(Filename)%(Extension)" />
     <Compile Include="../../scripts/application/*.cs" Link="Application/%(Filename)%(Extension)" />
+    <Compile Include="../../scripts/infrastructure/BoardJsonParser.cs" Link="Infrastructure/BoardJsonParser.cs" />
   </ItemGroup>
 </Project>

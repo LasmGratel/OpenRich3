@@ -5,7 +5,7 @@
 ## 项目边界
 
 - OpenRich3 使用 Godot Mono 4.7.2、C# 和 Godot 4.x 2D API，目标是重建《大富翁3》的核心玩法。
-- 当前工程仍处于资源研究阶段；已建立启动/标题、单人选择和台北四角色道路移动切片，但尚未建立完整回合/经济流程。当前 `project.godot` 入口直接打开 `InGame.tscn` 便于棋盘开发。
+- 当前工程已有启动/标题、单人选择与台北核心回合：掷骰、路口选择、地点决策、购地、五级住宅、同街过路费及 AI 轮换。物价暂固定为配置值，日历、公司/股票/卡片/事件和破产拍卖尚未完成；不足支付过路费时停在待付款，不能跳过。规则来源、状态机和边界见 `resources/boards/core-turns.md`。当前 `project.godot` 入口直接打开 `InGame.tscn` 便于棋盘开发。
 - `rich3kit/` 是嵌套的独立 Rust 仓库。默认只调用它的提取能力，不修改其源码、Cargo 锁定文件或 Git 历史；若任务明确修复工具，先单独确认影响范围。
 - `rich3map/` 是独立的 Python/uv 资源转换工具。它读取原始 `MAP.MKF` 和 `16.PAT`，输出保留图块索引的 atlas/JSON/TileSet bundle；默认不把转换逻辑放进 Godot 运行时。
 - 原始游戏资源来自用户本机的 `D:\\SteamLibrary\\steamapps\\common\\richman123\\content`。不要把路径写死进游戏运行时代码，也不要把原始资源提交或重新分发。
@@ -106,6 +106,7 @@ Board (Node2D)
 - 棋子先沿逻辑路径移动，再由 BoardView 把逻辑格转换为局部像素位置。摄像机缩放和 UI 布局不得改变逻辑坐标。
 - Decoration/Interaction 层可以临时更新，但不得写回 `GameState` 或静态导入资源。
 - 当前台北道路派生数据位于 `resources/boards/generated/taipei.json`，用 `uv run --project rich3map rich3board <MAP.MKF>` 重建。角色配置和命令入口见 `resources/boards/README.md`；#03 连接语义及当前步数策略的未验证边界见 `research/rich3-exe/board-characters.md`。不要把当前切片策略误当成已验证的 DOS 原版规则。
+- 台北 JSON 的 `details` 已关联 23 条路段、83 块建地、10 家公司、5 座车站及特殊地点，Godot 通过 `BoardJsonParser` 加载为只读 `BoardDetails`；使用方法和攻略差异见 `resources/boards/taipei.md`。名称来自匹配的 `WORD.DAT`（名称码加 84），旧 `road_id` 字段不是路段编号；监狱/医院虽然原始类型为 0，仍是命名目的地。`guide_corrections` 仅记录攻略修正建议，不得默默覆盖原始价格。运行时产权、资金、房屋等级、剩余骰点、决策和地点队列均由 `GameState` 保存，命令入口为 `BoardSession`。
 
 ## C# 和 Godot 约定
 
@@ -131,6 +132,7 @@ dotnet build
 dotnet test
 dotnet test tests/domain/OpenRich3.Domain.Tests.csproj
 <godot-mono> --path . --headless --fixed-fps 60 --script res://tests/integration/BoardCharacters.gd
+<godot-mono> --path . --headless --fixed-fps 60 --script res://tests/integration/CoreTurns.gd
 cargo run --manifest-path rich3kit/Cargo.toml -- help
 uv run --project rich3map pytest -q
 uv run --project rich3map rich3map "D:\\SteamLibrary\\steamapps\\common\\richman123\\content" --output resources/extracted/tilemaps --project-root .

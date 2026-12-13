@@ -1,12 +1,12 @@
 # Title screen reverse-engineering notes
 
-These notes record the evidence used by the first Godot title-screen slice. They are intentionally limited to facts supported by the local executable reports and extracted assets.
+These notes record the evidence used by the first Godot title-screen slice. They separate extracted-asset observations from executable hypotheses; the current SS.EXE analysis does not prove that it loads or plays either intro GIF.
 
 ## Resource and drawing path
 
-- `SS.EXE` function `1000:162f` is a stream/resource processing entry. Its loop emits commands and calls the low-level plane routines while consuming a byte stream.
-- `SS.EXE` function `1000:18ef` selects VGA Graphics Controller registers `0x3ce/0x3cf` and copies one scanline buffer into each of the four VGA planes. `1000:1a61` performs the inverse-style four-plane copy in chunks of `0x2000` bytes.
-- The four-plane implementation explains why the original intro assets must be kept as the extracted `ss16.gif` and `mark.gif` frames instead of redrawing their logos with new artwork.
+- `SS.EXE` function `1000:162f` is a candidate buffer/command-stream conversion routine. Its loop calls helper routines, but its caller and input format are not established by the static call graph.
+- `SS.EXE` function `1000:18ef` selects VGA Graphics Controller registers `0x3ce/0x3cf`, changes the selector through values `0..3`, and executes `MOVSB`. The source/destination segment state is not reliably recovered, so the copy direction and buffer layout are unknown. `1000:1a61` moves chunks of up to `0x2000` bytes while cycling the same selectors; a four-plane conversion is a hypothesis, not a confirmed screen-write routine.
+- The original `ss16.gif` and `mark.gif` assets remain the source for the Godot intro visuals. Their relationship to `SS.EXE` has not been established; see [SS.EXE static findings](ss-exe-findings.md).
 - `RICH3.EXE` strings identify `WOR16.FON` and `WOR16.ASC` as runtime assets. The local files are 15,810 and 1,054 bytes: 527 entries, 30 bytes per 16x15 glyph. The ASC entries are big-endian Big5 character codes. This particular resource set does not contain every title-menu codepoint; the entries that are present map as follows:
 
   - `單人遊戲`: `單` absent, `人=423`, `遊=75`, `戲` absent
@@ -23,3 +23,5 @@ The screenshot supplied with the task shows the original 640x400 coordinate syst
 ## Limits
 
 The automatic Ghidra report does not produce reliable symbolic names for the title-menu dispatch loop. The first slice keeps the menu hit areas and keyboard selection in `Main.cs`, while logging the selected command. Full single-player/multiplayer flow belongs to the Application layer after its original command boundaries are traced.
+
+No DOSBox run or runtime file/VGA trace has yet connected `SS.EXE` to `ss16.gif`, `mark.gif`, or the title menu. The asset composition and screenshot coordinates above are independently supported by the extracted files and the supplied screenshot.

@@ -1,4 +1,10 @@
-"""Offline road graph export; never infer walkability from map artwork."""
+"""Export MAP.MKF location categories and the road graph.
+
+The visual atlas is deliberately not used to infer rules.  MAP.MKF block #02
+is the authoritative source for the location-shape values documented by the
+Rich3 editor notes: 1 event, 2 road, 3 port, 4 station, 5 seaport, 6 airport,
+7 property, 8 government lease and 9 company.
+"""
 
 import argparse
 import json
@@ -6,7 +12,14 @@ import struct
 from collections import deque
 from pathlib import Path
 
-from .converter import MAP_SIZE, MapFormatError, MkfArchive
+from .converter import MAP_SIZE, MapFormatError, MkfArchive, _resource_path
+from .taipei import enrich_taipei, identify_words
+
+
+# Only the Taipei walking graph is currently verified. Other transport types
+# need their own rules before this exporter can be extended to other maps.
+WALKABLE_KINDS = frozenset((1, 2, 4))
+LOCATION_KINDS = frozenset(range(1, 10))
 
 
 def decode_board(locations: bytes, connections: bytes, roster: bytes) -> dict:
@@ -21,9 +34,9 @@ def decode_board(locations: bytes, connections: bytes, roster: bytes) -> dict:
     count, *ids = struct.unpack("<7H", roster)
     if not 1 <= count <= 6 or any(i >= 12 for i in ids[:count]):
         raise MapFormatError("Invalid default roster")
-    # Event/station footprints are part of the road, properties are not.
+    # Event and station footprints participate in Taipei's walking graph.
     roads = {(i % 50, i // 50): r for i, r in enumerate(records)
-             if r[1] in (1, 2, 4)}
+             if r[1] in WALKABLE_KINDS}
 
     def path_to(start, target):
         queue = deque([start])
@@ -60,20 +73,44 @@ def decode_board(locations: bytes, connections: bytes, roster: bytes) -> dict:
             exits.append({"direction": direction, "path": path})
         cells.append({"x": at[0], "y": at[1], "kind": record[1],
                       "location_id": record[4], "exits": exits})
+    objects = []
+    for index, record in enumerate(records):
+        if record[1] not in LOCATION_KINDS:
+            continue
+        objects.append({
+            "x": index % MAP_SIZE,
+            "y": index // MAP_SIZE,
+            "kind": record[1],
+            "road_id": record[0],
+            "action_x": record[2],
+            "action_y": record[3],
+            "information_id": record[4],
+        })
     return {"version": 1, "map": "taipei", "source_blocks": [2, 3, 15],
-            "default_characters": ids[:count], "cells": cells}
+            "default_characters": ids[:count], "cells": cells,
+            "objects": objects}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
     parser.add_argument("--output", type=Path, default=Path("resources/boards/generated/taipei.json"))
+    parser.add_argument("--words", type=Path, help="WORD.DAT (default: beside MAP.MKF)")
+    parser.add_argument("--word-record-size", type=int, choices=(10, 12),
+                        help="WORD.DAT record size; autodetected from verified place names")
+    parser.add_argument("--basic", action="store_true", help="Export only the original road/category slice")
     args = parser.parse_args()
     archive = MkfArchive.read(args.archive)
     board = decode_board(archive.chunk(2), archive.chunk(3), archive.chunk(15))
+    if not args.basic:
+        words_data = (args.words or _resource_path(args.archive.parent, "WORD.DAT")).read_bytes()
+        size, words = identify_words(words_data, args.word_record_size)
+        board = enrich_taipei(board, archive, words)
+        board["word_record_size"] = size
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(board, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Exported {len(board['cells'])} road footprint cells to {args.output}")
+    print(f"Exported {len(board['cells'])} road cells and "
+          f"{len(board.get('details', {}).get('locations', []))} named locations to {args.output}")
 
 
 if __name__ == "__main__":

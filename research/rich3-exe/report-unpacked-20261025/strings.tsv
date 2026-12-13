@@ -1,0 +1,35 @@
+address	length	value
+1000:0005	5	H3   
+2000:2360	10	blGAME    
+2000:52b0	10	blMOUSESUB
+2000:5c50	10	blRICHSUB 
+3000:4ba0	10	blWORSUB  
+3915:bfac	15	Redo from start
+3915:bfbe	10	Bytes free
+3915:bfcb	36	Random-number seed (-32768 to 32767)
+3915:bff2	31	Hit any key to return to system
+3915:c022	5	line 
+3915:c02a	7	module 
+3915:c034	12	 at address 
+3915:c04d	17	Error 00 occurred
+3915:c061	17	Unprintable error
+3915:c075	14	Internal error
+3915:cfde	9	Setup.DAT
+3915:cff0	11	SHOPGBK.DAT
+3915:d042	8	DATE.BLK
+3915:d278	9	MOUSE.MKF
+3915:d300	17	Check CD-ROM ....
+3915:d374	12	EVENTVOC.MKF
+3915:d476	8	BASE.GOP
+3915:d4de	9	WOR16.FON
+3915:d502	9	WOR16.ASC
+3915:d524	9	NUM16.FON
+3915:d548	9	NUM32.FON
+3915:d5a4	8	Card.BLK
+3915:d652	23	 0, 7, 4,12, 6, 1, 0, 0
+3915:d66c	37	  25,100, 25, 30, 30, 15, 150 ,80, 20
+3915:d694	29	 0, 0, 0, 0, 0, 1, 0, 1, 5,-1
+3915:d6b4	29	 5,-1, 0,-1, 0,-1, 0,-1, 0,-1
+3915:d741	48	  9,23, 10,23, 11,22, 12,21,  1,20,  2,19,  3,20
+3915:d774	21	 0,-1, 1,0, 0,1, -1,0
+3915:d870	13	_C_FILE_INFO=

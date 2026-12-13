@@ -10,6 +10,8 @@
 [ext_resource type="Script" path="res://scripts/presentation/GameView.cs" id="7_view"]
 [ext_resource type="Script" path="res://scripts/bootstrap/InGame.cs" id="8_session"]
 [ext_resource type="PackedScene" path="res://scenes/board/BoardCharacter.tscn" id="9_character"]
+[ext_resource type="PackedScene" path="res://scenes/ui/TurnPanel.tscn" id="10_turn"]
+[ext_resource type="PackedScene" path="res://scenes/board/PropertyMarker.tscn" id="11_property"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ib30j"]
 font = ExtResource("3_rbkic")
@@ -32,6 +34,7 @@ font_color = Color(0, 190, 223, 1)
 [node name="InGame" type="Node2D" unique_id=1899245529]
 script = ExtResource("8_session")
 CharacterScene = ExtResource("9_character")
+PropertyScene = ExtResource("11_property")
 CharacterIds = PackedInt32Array(0, 10, 1, 9)
 ControlKinds = PackedInt32Array(0, 1, 1, 1)
 SpawnCells = PackedVector2Array(24, 25, 25, 25, 24, 26, 25, 26)
@@ -170,3 +173,7 @@ limit_top = 0
 limit_right = 2400
 limit_bottom = 2400
 position_smoothing_enabled = false
+
+[node name="TurnPanel" parent="Control" instance=ExtResource("10_turn")]
+
+[node name="PropertyEntities" type="Node2D" parent="Control/GameView/ViewportContainer/BoardViewport/TaipeiBoard"]

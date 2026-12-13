@@ -1,4 +1,4 @@
-# RICH3.exe Ghidra analysis
+# SS.EXE Ghidra analysis
 
 - Executable: `/D:/SteamLibrary/steamapps/common/richman123/content/SS.EXE`
 - Format: Old-style DOS Executable (MZ)

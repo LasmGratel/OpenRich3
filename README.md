@@ -2,12 +2,12 @@
 
 OpenRich3 是一个使用 Godot Mono 4.7、C# 和 Godot 4.x 2D API，重建《大富翁3》核心玩法的研究型项目。目标是保留原作的地图、回合、地产、股票、事件、卡片和角色系统，同时用可测试的现代代码组织替代原始 DOS 程序的隐式状态。
 
-项目目前处于资料整理和第一个可视化切片阶段，尚不能运行完整游戏。架构、资源格式和待验证事项以 [AGENTS.md](AGENTS.md) 为准。
+项目目前可运行台北核心回合切片，尚未实现完整游戏。规则来源、操作和未实现边界见 [核心回合](resources/boards/core-turns.md)，架构约定见 [AGENTS.md](AGENTS.md)。
 
 ## 当前状态
 
 - Godot Mono 版本：`4.7.2.stable.mono`。
-- 游戏工程：当前项目入口直接打开 `scenes/game/InGame.tscn` 便于开发棋盘。`scenes/bootstrap/Intro.tscn` 仍提供开屏动画到标题菜单的完整入口；返回 `Main.tscn` 直接显示菜单。已接入基础角色移动轮换，完整回合与经济规则尚未实现。
+- 游戏工程：当前项目入口直接打开 `scenes/game/InGame.tscn`。`scenes/bootstrap/Intro.tscn` 提供开屏动画到标题菜单的完整入口；返回 `Main.tscn` 直接显示菜单。台北支持掷骰、分岔选择、地点结算、购地、五级住宅和同街过路费；完整事件、金融、日历与破产拍卖仍待实现。
 - 地图表现方案：使用 Godot `TileMapLayer`，不用已经弃用的 `TileMap` 作为新代码的地图根节点。
 - 资源工具：`rich3kit/` 是本地 Rust 工具仓库，包含 MKF、BLK、四平面图像和地图提取命令。
 - 角色资源：`resources/characters/` 按 0～11 生成 12 个角色目录，包含 `CharacterDefinition`、PPM/PPS 图集、`SpriteFrames` 动画资源和保留原始编号的 `frames.json`。
@@ -27,7 +27,9 @@ OpenRich3 是一个使用 Godot Mono 4.7、C# 和 Godot 4.x 2D API，重建《�
 
 `scenes/game/InGame.tscn` 中的 `Control/GameView` 是固定在 `(208,64)` 的 `432×336` 地图窗口。独立 `SubViewport` 显示台北地图，地图和摄像机保持原始比例，地图不会覆盖窗口外的 UI。窗口内可用右键或中键拖动，获得焦点后可用方向键按一个图块平移；摄像机受地图边界限制，滚轮不缩放。布局、视口尺寸和摄像机参数定义在场景中，`GameView.cs` 处理输入和平移。
 
-棋盘现在默认包含孫小美、沙隆巴斯、錢夫人、小丹尼，一名本地玩家和三名 AI。单人场景确认选择后进入棋盘；点击现有 GO 区域掷骰，角色沿 MAP.MKF 地点/连接数据导出的道路路径移动，随后 AI 自动轮换。人数由场景数组配置，已验证六人配置，联机控制类型及命令入口已预留。WASD 不移动角色，PPS 保持 64×64 原始尺寸。道路导入和基础策略的限制见 [棋盘说明](resources/boards/README.md) 与 [资源研究记录](research/rich3-exe/board-characters.md)，尚未复原完整原版移动规则。
+棋盘默认包含孫小美、沙隆巴斯、錢夫人、小丹尼，一名本地玩家和三名 AI，现金和存款分别为 100000。单人场景确认后进入棋盘，点击现有 GO 区域掷骰；路口由本地玩家选择北/东/南/西，独路自动前进。停在无主地可购买，再次到自己的地块可建造，每次一级、最高五级；踩中对手地产按同街产权合计收费。决策完成后再次点击 GO 结束回合，AI 使用同一命令入口自动处理。银行支持基本存取款，得点地点与赌城支持点券结算。
+
+产权和住宅使用既有 `BASE.GOP` 派生图块显示，账本与决策视图布局定义在 `TurnPanel.tscn`，使用原版位图字体。人数由场景数组配置，已验证六人配置；联机保留分开的掷骰、选路、决策与结束回合命令，尚无网络传输。WASD 不移动角色，方向键仍只平移摄像机。地图与摄像机保持 1 倍比例。#03 连接的精确 DOS 计步语义仍待动态验证，不能把当前连接计步策略称为完整原版复原。
 
 ## 设计目标
 
@@ -145,6 +147,7 @@ dotnet test
 dotnet test tests/domain/OpenRich3.Domain.Tests.csproj
 uv run --project rich3map pytest -q
 <godot-mono> --path . --headless --fixed-fps 60 --script res://tests/integration/BoardCharacters.gd
+<godot-mono> --path . --headless --fixed-fps 60 --script res://tests/integration/CoreTurns.gd
 cargo test --manifest-path rich3kit/Cargo.toml
 ```
 

@@ -15,6 +15,20 @@ func settle():
 	await process_frame
 	await process_frame
 
+func handle_local(game):
+	if game.GetCurrentPlayerId() != 0:
+		return
+	match game.GetTurnPhase():
+		1: # Choice at the current junction, after the authoritative dice roll.
+			var choices = game.GetAvailableDirections()
+			verify(choices.size() > 0, "At least one legal junction direction")
+			if choices.size() > 0:
+				verify(game.ChooseDirection(choices[0]), "Local branch command")
+		3:
+			verify(game.Decide(game.GetDecisionKind() in [0, 1]), "Resolve current location")
+		4:
+			game.get_node("Control/RollButton").emit_signal("pressed")
+
 func run_check():
 	root.size = Vector2i(640, 400)
 	change_scene_to_file("res://scenes/game/InGame.tscn")
@@ -24,6 +38,8 @@ func run_check():
 	var terrain = board.get_node("TerrainLayer")
 	var entities = board.get_node("BoardEntities")
 	verify(game.GetPlayerCount() == 4 and entities.get_child_count() == 4, "Initial four characters")
+	verify(game.GetCash(0) == 100000 and game.GetDeposit(0) == 100000, "Original starting funds")
+	verify(board.get_node("PropertyEntities").get_child_count() == 83, "83 independently rendered properties")
 	for i in range(4):
 		var cell = game.GetPlayerCell(i)
 		var pawn = entities.get_child(i)
@@ -57,8 +73,10 @@ func run_check():
 		for i in range(4):
 			verify(game.IsRoadCell(game.GetPlayerCell(i)), "Movement remains on road")
 		if game.GetCurrentPlayerId() == 0 and not game.IsMoving():
-			returned = true
-			break
+			if game.GetTurnPhase() == 0 and game.GetTurnNumber() > 1:
+				returned = true
+				break
+		handle_local(game)
 	verify(returned, "Local + three AI turns must return to local input")
 	verify(game.GetPlayerCell(0) != initial, "GO actually advances local pawn")
 	verify(not game.get_node("Control/RollButton").disabled, "GO enabled for next local turn")

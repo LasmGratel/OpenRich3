@@ -1,4 +1,4 @@
-# RICH3.exe Ghidra analysis
+# JS3.EXE Ghidra analysis
 
 - Executable: `/D:/SteamLibrary/steamapps/common/richman123/content/JS3.EXE`
 - Format: Old-style DOS Executable (MZ)
